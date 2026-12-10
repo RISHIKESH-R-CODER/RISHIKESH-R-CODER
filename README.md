@@ -178,9 +178,7 @@
 ---
 
 
-<p align="center">
-  ⭐ <b>Turning Ideas into Reality Through Code.</b>
-</p>
+
 
 <p align="center">
   <i>Always Learning | Always Building | Always Improving</i>
