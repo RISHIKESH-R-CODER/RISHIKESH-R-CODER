@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Java+Programmer;Full+Stack+Developer;Problem+Solver;Building+Real+World+Applications" />
 </p>
----
 
 ## 🌐 Connect With Me
 
