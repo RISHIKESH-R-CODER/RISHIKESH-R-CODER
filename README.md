@@ -47,7 +47,7 @@
 
 
 ## 💻 Tech Stack
-
+<p align="center">
 ### Programming Languages
 
 <p>
@@ -76,6 +76,8 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel" />
+</p>
+
 </p>
 
 ---
