@@ -178,7 +178,9 @@
 ---
 
 
-
+<p align="center">
+  ⭐ <b>Think. Build. Solve. Evolve.</b>
+</p>
 
 <p align="center">
   <i>Always Learning | Always Building | Always Improving</i>
