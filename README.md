@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Java+Programmer;Full+Stack+Developer;Problem+Solver;Building+Real+World+Applications" />
 </p>
 
-## 🌐 Connect With Me
+<h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
   <a href="mailto:rishikeshrd06@gmail.com">
@@ -46,39 +46,36 @@
 ---
 
 
-## 💻 Tech Stack
-<p align="center">
-### Programming Languages
 
-<p>
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,c,js,php,python" />
 </p>
 
-### Frontend Development
-
-<p>
+<h3 align="center">Frontend Development</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
-### Backend & Frameworks
-
-<p>
+<h3 align="center">Backend & Frameworks</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel" />
 </p>
 
-### Database
-
-<p>
+<h3 align="center">Databases</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### Tools & Technologies
-
-<p>
+<h3 align="center">Tools & Technologies</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel" />
 </p>
 
-</p>
+
 
 ---
 
