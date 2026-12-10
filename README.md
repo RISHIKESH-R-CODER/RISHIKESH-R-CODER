@@ -18,9 +18,9 @@
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://my-portfolio-rishikesh5.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit_Now-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://github.com/RISHIKESH-R-CODER">
+  <a href="https://github.com/RISHIKESH-R-CODER" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -103,7 +103,7 @@
 
 <p align="left">
   <a href="https://rishikesh-r-coder.github.io/Chronos-Luxe-Luxury-Watch-E-commerce-Website--/shop.html" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-VISIT_NOW-2ea44f?style=for-the-badge" alt="Chronos Luxe Live Demo"/>
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-2ea44f?style=for-the-badge" alt="Chronos Luxe Live Demo"/>
   </a>
   <a href="https://github.com/RISHIKESH-R-CODER/Chronos-Luxe-Luxury-Watch-E-commerce-Website--">
     <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source Code"/>
@@ -123,7 +123,7 @@
 <!-- ADAPTIVE QUIZ SYSTEM -->
 <p align="left">
   <a href="https://ai-driven-quiz-system-using-python.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-VISIT_NOW-2ea44f?style=for-the-badge" alt="Quiz System Live Demo"/>
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-2ea44f?style=for-the-badge" alt="Quiz System Live Demo"/>
   </a>
   <a href="YOUR-QUIZ-GITHUB-REPOSITORY-URL">
     <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source Code"/>
