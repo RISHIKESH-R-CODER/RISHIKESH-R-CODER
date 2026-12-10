@@ -161,15 +161,19 @@
 
 ---
 
-## 🎓 Education
+<h2 align="center">🎓 Education</h2>
 
-**B.E. Computer Science and Engineering**
+<h3 align="center">B.E. Computer Science and Engineering</h3>
 
-Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai
+<p align="center">
+  Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai
+</p>
 
-2024 – 2028
-
-**CGPA: 8.2 / 10.0**
+<p align="center">
+  <b>2024 – 2028</b>
+  <br/>
+  <b>CGPA: 8.2 / 10.0</b>
+</p>
 
 ---
 
