@@ -111,10 +111,12 @@
 - Created interactive product detail pages.
 
 <p align="left">
-  <a href="[YOUR-CHRONOS-DEMO-URL](https://rishikesh-r-coder.github.io/Chronos-Luxe-Luxury-Watch-E-commerce-Website--/shop.html)" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-2ea44f?style=for-the-badge" />
+  <a href="https://rishikesh-r-coder.github.io/Chronos-Luxe-Luxury-Watch-E-commerce-Website--/shop.html" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-VISIT_NOW-2ea44f?style=for-the-badge" alt="Chronos Luxe Live Demo"/>
   </a>
-  
+  <a href="https://github.com/RISHIKESH-R-CODER/Chronos-Luxe-Luxury-Watch-E-commerce-Website--">
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source Code"/>
+  </a>
 </p>
 
 ---
@@ -127,9 +129,13 @@
 - Implemented real-time score evaluation and instant feedback.
 - Added randomized questions across multiple quiz categories.
 
+<!-- ADAPTIVE QUIZ SYSTEM -->
 <p align="left">
   <a href="https://ai-driven-quiz-system-using-python.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-2ea44f?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-VISIT_NOW-2ea44f?style=for-the-badge" alt="Quiz System Live Demo"/>
+  </a>
+  <a href="YOUR-QUIZ-GITHUB-REPOSITORY-URL">
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source Code"/>
   </a>
 </p>
 
