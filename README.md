@@ -1,8 +1,3 @@
-
-<!-- ====================================== -->
-<!--           RISHIKESH R PROFILE          -->
-<!-- ====================================== -->
-
 <h1 align="center">Hi 👋, I'm Rishikesh R</h1>
 
 <h3 align="center">
@@ -12,10 +7,19 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Java+Programmer;Full+Stack+Developer;Problem+Solver;Building+Real+World+Applications" />
 </p>
+---
+
+## 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/Rishikesh R/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:rishikeshrd06@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/RISHIKESH-R-CODER">
-    <img src="https://komarev.com/ghpvc/?username=RISHIKESH-R-CODER&label=Profile%20Views&color=0e75b6&style=flat" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -39,21 +43,6 @@
 
 ---
 
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/Rishikesh R/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:rishikeshrd06@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/RISHIKESH-R-CODER">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
 
 ## 💻 Tech Stack
 
@@ -183,18 +172,6 @@ Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering College, Chennai
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RISHIKESH-R-CODER&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RISHIKESH-R-CODER&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RISHIKESH-R-CODER&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 <p align="center">
   ⭐ <b>Turning Ideas into Reality Through Code.</b>
