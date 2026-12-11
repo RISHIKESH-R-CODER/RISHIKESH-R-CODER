@@ -125,7 +125,7 @@
     <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-2ea44f?style=for-the-badge" alt="Quiz System Live Demo"/>
   </a>
   <a href="YOUR-QUIZ-GITHUB-REPOSITORY-URL">
-    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source Code"/>
+    <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code"/>
   </a>
 </p>
 
